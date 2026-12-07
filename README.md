@@ -204,6 +204,6 @@ The lint command may report existing warnings; resolve new errors introduced by 
 
 <div align="center">
 
-**SACH · Making compliance easier to review, explain, and audit.**
+***SACH · Making compliance easier to review, explain, and audit.***
 
 </div>
