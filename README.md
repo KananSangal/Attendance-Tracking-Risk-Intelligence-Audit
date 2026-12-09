@@ -71,8 +71,8 @@ The risk engine can use the rolling median of camera headcount samples over a te
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/KananSangal/Project-S.A.C.H..git
-cd Project-S.A.C.H.
+git clone https://github.com/KananSangal/Attendance-Tracking-Risk-Intelligence-Audit.git
+cd Attendance-Tracking-Risk-Intelligence-Audit
 ```
 
 ### 2. Set up the backend
@@ -204,6 +204,6 @@ The lint command may report existing warnings; resolve new errors introduced by 
 
 <div align="center">
 
-**SACH · Making compliance easier to review, explain, and audit.**
+***SACH · Making compliance easier to review, explain, and audit.***
 
 </div>
